@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "plumed2": {
+      "command": "python",
+      "args": [
+        "-m",
+        "plumed_mcp_server.main"
+      ],
+      "cwd": "f:\\develop\\plumed2-mcp-server\\11",
+      "alwaysAllow": [
+        "generate_plumed_input",
+        "validate_plumed_syntax",
+        "optimize_plumed_performance",
+        "get_plumed_template"
+      ]
+    }
+  }
+}
