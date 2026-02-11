@@ -28,9 +28,9 @@ mcp.resource("plumed://best_practices/{scenario}")(best_practices_resource)
 
 # Additional tools and resource definitions will be added here in the future
 
-if __name__ == "__main__":
-    # Run server, using STDIO transport by default
-    # For development, you might run this with: fastmcp dev main.py
-    # Or for basic execution: fastmcp run main.py
-    # Or directly: python main.py
+def main():
+    """Entry point for the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()

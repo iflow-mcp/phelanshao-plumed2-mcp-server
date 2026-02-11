@@ -1,0 +1,2 @@
+[console_scripts]
+plumed2-mcp-server = plumed_mcp_server.main:main
